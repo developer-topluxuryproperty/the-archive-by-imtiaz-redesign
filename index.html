@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Archive by Imtiaz at DLRC, Dubai — Luxury Apartments | Top Luxury Property</title>
+<meta name="description" content="Imtiaz The Archive, off-plan project at DLRC, Dubai offering studio, 1, 2 & 3 bedroom apartments with best features, expected to handover Q3 2028.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS — "The Archive" dossier system
+   ============================================================ */
+:root{
+  --white:      #ffffff;
+  --paper:      #f6f7f8;
+  --paper-2:    #eff1f3;
+  --ink:        #0a0c0f;
+  --ink-2:      #14181d;
+  --ink-3:      #2b323a;
+  --muted:      #6a737d;
+  --muted-2:    #98a1ab;
+  --line:       #e4e7ea;
+  --line-2:     #d2d7dd;
+  --line-dark:  rgba(255,255,255,.14);
+  --accent:     #a9803c;
+  --accent-2:   #c69b52;
+  --accent-tint:rgba(169,128,60,.1);
+  --live:       #17915d;
+  --r-xs:       6px;
+  --r-sm:       10px;
+  --stamp:      #8c3b2e;
+  --shadow:     0 18px 40px -18px rgba(10,12,15,.25);
+
+  --serif: "Fraunces", Georgia, serif;
+  --sans:  "Inter", -apple-system, sans-serif;
+  --mono:  "IBM Plex Mono", ui-monospace, monospace;
+
+  --container: 1180px;
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--sans); font-size:16px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block;}
+a{color:inherit; text-decoration:none;}
+ul{margin:0; padding:0; list-style:none;}
+button{font-family:inherit; cursor:pointer;}
+.wrap{max-width:var(--container); margin:0 auto; padding-inline:24px;}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.001ms !important; transition-duration:.001ms !important;}
+}
+
+/* -------- shared "folio" section header -------- */
+.folio-head{display:flex; align-items:baseline; gap:16px; margin-bottom:28px;}
+.folio-head .folio-num{
+  font-family:var(--mono); font-size:12px; letter-spacing:.12em; color:var(--accent);
+  border:1px solid var(--accent); border-radius:2px; padding:3px 7px; flex:none;
+}
+.folio-head h2{
+  font-family:var(--serif); font-weight:450; font-size:clamp(24px,3vw,34px);
+  margin:0; color:var(--ink); flex:1;
+}
+.folio-head::after{content:""; flex:1; height:1px; background:var(--line); align-self:center; display:none;}
+@media(min-width:720px){ .folio-head::after{display:block;} }
+section.block{padding-block:56px;}
+section.block.tinted{background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+header.site-header{
+  position:sticky; top:0; z-index:50; background:var(--ink-2);
+  border-bottom:1px solid rgba(198,155,82,.25);
+}
+.header-inner{
+  max-width:var(--container); margin:0 auto; padding:14px 24px;
+  display:flex; align-items:center; justify-content:space-between; gap:20px;
+}
+.brandmark{display:flex; align-items:center; gap:10px; color:var(--white);}
+.brandmark .mark{
+  width:34px; height:34px; border:1px solid var(--accent-2); border-radius:2px;
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--serif); font-style:italic; font-size:18px; color:var(--accent-2);
+}
+.brandmark .word{font-family:var(--mono); font-size:12px; letter-spacing:.16em; line-height:1.3;}
+.brandmark .word b{display:block; font-family:var(--serif); font-style:italic; font-size:16px; letter-spacing:0; color:var(--white);}
+
+nav.main-nav{display:flex; align-items:center; gap:28px;}
+nav.main-nav > ul{display:flex; gap:26px; align-items:center;}
+nav.main-nav > ul > li{position:relative;}
+nav.main-nav > ul > li > a{
+  font-family:var(--mono); font-size:12px; letter-spacing:.09em; text-transform:uppercase;
+  color:var(--white); opacity:.88; padding:8px 0; display:inline-block;
+}
+nav.main-nav > ul > li:hover > a{opacity:1; color:var(--accent-2);}
+.sub-menu{
+  position:absolute; top:100%; left:0; background:var(--white); min-width:210px;
+  border:1px solid var(--line-2); box-shadow:var(--shadow); padding:6px 0;
+  opacity:0; visibility:hidden; transform:translateY(4px); transition:.16s ease;
+}
+li.sub-menu-container:hover > .sub-menu{opacity:1; visibility:visible; transform:translateY(0);}
+.sub-menu li a{
+  display:block; padding:9px 16px; font-family:var(--sans); font-size:13.5px; color:var(--ink);
+  border-bottom:1px solid var(--line);
+}
+.sub-menu li:last-child a{border-bottom:none;}
+.sub-menu li a:hover{color:var(--accent); background:var(--paper);}
+
+.currency-btn{
+  font-family:var(--mono); font-size:12px; letter-spacing:.08em; color:var(--white);
+  border:1px solid rgba(198,155,82,.4); border-radius:var(--r-xs); padding:7px 12px; background:transparent;
+}
+.currency-btn:hover{border-color:var(--accent-2);}
+.hamburger{display:none; background:none; border:none; padding:6px;}
+.hamburger svg{width:22px; height:22px; fill:var(--white);}
+
+@media (max-width: 900px){
+  nav.main-nav > ul{display:none;}
+  .hamburger{display:block;}
+  .currency-btn{display:none;}
+  .brandmark .word{display:none;}
+}
+/* mobile off-canvas panel (reuses off-canvas id from source markup) */
+.off-canvas{
+  position:fixed; inset:0 0 0 auto; width:min(78vw,320px); background:var(--ink);
+  transform:translateX(100%); transition:transform .25s ease; z-index:80; padding:22px;
+  box-shadow:-10px 0 30px rgba(0,0,0,.35);
+}
+.off-canvas.open{transform:translateX(0);}
+.off-canvas .close-btn{color:var(--white); font-size:26px; float:right; background:none; border:none;}
+.off-canvas ul{margin-top:36px;}
+.off-canvas > ul > li{border-bottom:1px solid rgba(255,255,255,.1);}
+.off-canvas > ul > li > a{
+  display:block; padding:13px 2px; font-family:var(--mono); font-size:13px; letter-spacing:.08em;
+  text-transform:uppercase; color:var(--white);
+}
+.off-canvas .sub-menu{position:static; background:none; border:none; box-shadow:none; opacity:1; visibility:visible; transform:none; padding-left:12px;}
+.off-canvas .sub-menu li a{color:rgba(255,255,255,.75); border-bottom:none; font-family:var(--sans); padding:7px 4px;}
+.scrim{position:fixed; inset:0; background:rgba(0,0,0,.4); opacity:0; visibility:hidden; transition:.2s; z-index:70;}
+.scrim.show{opacity:1; visibility:visible;}
+
+/* ============================================================
+   HERO — dossier cover
+   ============================================================ */
+.hero{
+  background:linear-gradient(180deg,var(--ink),var(--ink-2) 70%);
+  color:var(--white); position:relative; overflow:hidden;
+}
+.hero-grid{
+  max-width:var(--container); margin:0 auto; padding:52px 24px 64px;
+  display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center;
+}
+.case-number{
+  font-family:var(--mono); font-size:12px; letter-spacing:.16em; color:var(--accent-2);
+  display:flex; align-items:center; gap:10px; margin-bottom:18px;
+}
+.case-number .dot{width:6px; height:6px; border-radius:50%; background:var(--live); box-shadow:0 0 0 3px rgba(23,145,93,.18);}
+.hero h1{
+  font-family:var(--serif); font-weight:450; font-size:clamp(34px,5vw,58px); line-height:1.04;
+  margin:0 0 10px;
+}
+.hero .locline{
+  font-family:var(--sans); font-size:15px; color:rgba(255,255,255,.75); margin-bottom:28px;
+}
+.hero .locline a{color:var(--accent-2); border-bottom:1px solid rgba(198,155,82,.4);}
+
+.ledger{border-top:1px solid rgba(198,155,82,.28); margin-bottom:30px;}
+.ledger-row{
+  display:flex; justify-content:space-between; align-items:baseline; gap:12px;
+  padding:13px 0; border-bottom:1px solid rgba(198,155,82,.28);
+}
+.ledger-row .label{
+  font-family:var(--mono); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase;
+  color:rgba(255,255,255,.62); white-space:nowrap;
+}
+.ledger-row .fill{flex:1; border-bottom:1px dotted rgba(198,155,82,.35); margin-bottom:5px;}
+.ledger-row .value{font-family:var(--serif); font-size:19px; color:var(--accent-2); white-space:nowrap;}
+
+.hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+.btn{
+  font-family:var(--mono); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase;
+  padding:14px 24px; border-radius:var(--r-xs); display:inline-flex; align-items:center; gap:8px;
+  transition:.2s ease; border:1px solid transparent; cursor:pointer;
+}
+.btn-brass{background:var(--accent); color:var(--ink); border-color:var(--accent);}
+.btn-brass:hover{background:var(--accent-2); border-color:var(--accent-2);}
+.btn-outline{border-color:rgba(198,155,82,.55); color:var(--white); background:transparent;}
+.btn-outline:hover{border-color:var(--accent-2); color:var(--accent-2);}
+.btn-stamp{border-color:var(--stamp); color:#f3d9d3; background:transparent;}
+
+.hero-photo{position:relative; padding:26px 18px 10px 6px;}
+
+/* the index-card mount sitting behind the photograph, rotated the opposite way
+   so the two paper edges peek out — like a print pasted into a case file */
+.exhibit-card{position:relative; transform:rotate(-1.3deg); transition:transform .4s ease;}
+.exhibit-card::before{
+  content:""; position:absolute; inset:-14px -10px -22px -10px; background:var(--white);
+  border:1px solid var(--line-2); transform:rotate(2.1deg); z-index:-1;
+  box-shadow:0 2px 0 var(--white), 0 1px 0 var(--line-2);
+}
+.exhibit-frame{
+  position:relative; overflow:hidden; background:var(--ink); border:1px solid var(--line-2);
+  box-shadow:var(--shadow);
+}
+.exhibit-frame img{
+  aspect-ratio:8/5; object-fit:cover; width:100%; display:block;
+  filter:grayscale(1) contrast(1.08) brightness(.9);
+  transition:filter 1.5s cubic-bezier(.4,0,.2,1);
+}
+.exhibit-frame.developed img{filter:none;}
+.develop-sweep{
+  position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.5) 48%,rgba(255,255,255,0) 100%);
+  transform:translateY(-100%);
+}
+.exhibit-frame.developed .develop-sweep{animation:sweepDown 1.3s ease forwards;}
+@keyframes sweepDown{ to{ transform:translateY(100%); } }
+
+/* corner mounts, like an old photo-album corner clip holding the print down */
+.corner-mount{position:absolute; width:20px; height:20px; background:var(--ink); z-index:2;}
+.corner-mount.tl{top:-1px; left:-1px; clip-path:polygon(0 0,100% 0,0 100%);}
+.corner-mount.tr{top:-1px; right:-1px; clip-path:polygon(100% 0,100% 100%,0 0);}
+.corner-mount.bl{bottom:-1px; left:-1px; clip-path:polygon(0 0,100% 100%,0 100%);}
+.corner-mount.br{bottom:-1px; right:-1px; clip-path:polygon(100% 0,100% 100%,0 100%);}
+
+/* blueprint-style caption / callout beneath the print */
+.exhibit-caption{
+  display:flex; align-items:center; gap:10px; margin-top:16px; padding-left:4px;
+  font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}
+.exhibit-caption .leader{width:30px; height:1px; background:var(--accent-2); flex:none;}
+
+.stamp-badge{
+  position:absolute; right:-14px; top:6px; width:110px; height:110px; border-radius:50%;
+  border:2px solid var(--stamp); color:var(--stamp); background:var(--white);
+  display:flex; align-items:center; justify-content:center; text-align:center;
+  transform:rotate(11deg); box-shadow:var(--shadow); padding:10px; z-index:3;
+}
+.stamp-badge span{font-family:var(--mono); font-size:10px; letter-spacing:.05em; line-height:1.4; text-transform:uppercase;}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr; gap:44px; padding-top:36px;}
+  .hero-photo{order:-1; padding:20px 12px 6px 4px;}
+  .exhibit-card{transform:rotate(-.6deg);}
+  .exhibit-card::before{transform:rotate(1deg);}
+  .stamp-badge{width:90px; height:90px; right:-8px; top:-10px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .exhibit-frame img{filter:none; transition:none;}
+  .develop-sweep{display:none;}
+}
+
+/* ============================================================
+   PROJECT DETAILS ledger table
+   ============================================================ */
+.breadcrumbs{font-family:var(--mono); font-size:11.5px; color:var(--muted); letter-spacing:.03em; margin-bottom:28px;}
+.breadcrumbs a{color:var(--muted); border-bottom:1px dotted var(--line-2);}
+.breadcrumbs a:hover{color:var(--accent);}
+.breadcrumbs .sep{margin:0 6px; color:var(--line-2);}
+
+.details-table{border-top:1px solid var(--line-2);}
+.details-table li{
+  display:flex; justify-content:space-between; gap:16px; padding:14px 4px;
+  border-bottom:1px solid var(--line); font-size:14.5px; color:var(--muted);
+}
+.details-table li strong{font-family:var(--serif); font-weight:600; color:var(--ink); text-align:right;}
+.details-table li a{color:var(--accent);}
+.details-table li a:hover{text-decoration:underline;}
+
+/* two column: details + highlights/aside */
+.details-flex{display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:start;}
+@media(max-width:900px){ .details-flex{grid-template-columns:1fr;} }
+
+.highlights-list li{
+  position:relative; padding:10px 0 10px 26px; border-bottom:1px solid var(--line); font-size:14.5px;
+}
+.highlights-list li::before{
+  content:"—"; position:absolute; left:0; color:var(--accent); font-family:var(--mono);
+}
+
+/* aside lead form */
+.aside-form{
+  background:var(--ink-2); color:var(--white); padding:30px; border-radius:var(--r-sm);
+  border:1px solid var(--accent); position:relative;
+}
+.aside-form::before{
+  content:"CASE FILE · 10503"; position:absolute; top:-11px; left:22px; background:var(--paper);
+  color:var(--accent); font-family:var(--mono); font-size:10px; letter-spacing:.1em; padding:2px 8px;
+}
+.aside-form h3{font-family:var(--serif); font-weight:450; font-size:22px; margin:6px 0 6px;}
+.aside-form .subhead{font-size:13.5px; color:rgba(255,255,255,.7); margin-bottom:20px;}
+.lead-form{display:flex; flex-direction:column; gap:12px;}
+.lead-form input, .lead-form select{
+  background:transparent; border:none; border-bottom:1px solid rgba(198,155,82,.4);
+  color:var(--white); font-family:var(--sans); font-size:14px; padding:9px 2px; outline:none;
+}
+.lead-form select{color:rgba(255,255,255,.85);}
+.lead-form select option{color:#111;}
+.lead-form input::placeholder{color:rgba(255,255,255,.45);}
+.lead-form input:focus, .lead-form select:focus{border-color:var(--accent-2);}
+.lead-form .form-btn{
+  margin-top:8px; background:var(--accent); color:var(--ink); border:none; border-radius:2px;
+  padding:13px; font-family:var(--mono); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase;
+}
+.lead-form .form-btn:hover{background:var(--accent-2);}
+
+/* ============================================================
+   PAYMENT PLAN
+   ============================================================ */
+.plan-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line-2); border:1px solid var(--line-2); margin-bottom:32px;}
+.plan-box{background:var(--white); padding:26px 14px; text-align:center; border-radius:var(--r-xs);}
+.plan-number{font-family:var(--serif); font-size:clamp(30px,4vw,42px); color:var(--accent); font-weight:450;}
+.plan-number span{font-size:.5em; vertical-align:top;}
+.plan-description{font-size:13.5px; margin-top:4px;}
+.plan-subdescription{font-size:11.5px; color:var(--muted); font-family:var(--mono); letter-spacing:.03em; margin-top:2px;}
+@media(max-width:720px){ .plan-grid{grid-template-columns:repeat(2,1fr);} }
+
+.read-more-wrapper{position:relative;}
+.read-more-content{overflow:hidden; max-height:260px; position:relative;}
+.read-more-content.collapsed::after{
+  content:""; position:absolute; left:0; right:0; bottom:0; height:70px;
+  background:linear-gradient(180deg,rgba(242,236,222,0),var(--white));
+}
+.block:not(.tinted) .read-more-content.collapsed::after{background:linear-gradient(180deg,rgba(242,236,222,0),var(--paper));}
+.read-more-btn{
+  margin-top:14px; background:none; border:1px solid var(--accent); color:var(--accent);
+  font-family:var(--mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase;
+  padding:9px 18px; border-radius:2px;
+}
+.read-more-btn:hover{background:var(--accent); color:var(--white);}
+
+.ledger-table{width:100%; border-collapse:collapse; margin:22px 0; font-size:14px;}
+.ledger-table th, .ledger-table td{
+  border-bottom:1px solid var(--line-2); padding:11px 12px; text-align:left; font-family:var(--sans);
+}
+.ledger-table th{font-family:var(--mono); font-size:11px; letter-spacing:.09em; text-transform:uppercase; color:var(--muted); background:rgba(169,121,60,.08);}
+.ledger-table td:last-child, .ledger-table th:last-child{font-family:var(--mono); font-size:13px;}
+
+.rich-copy h3{font-family:var(--serif); font-weight:600; font-size:19px; margin:24px 0 8px;}
+.rich-copy h3:first-child{margin-top:0;}
+.rich-copy p{margin:0 0 14px; color:var(--muted);}
+.rich-copy ul{margin:0 0 16px; padding-left:0;}
+.rich-copy ul li{position:relative; padding-left:20px; margin-bottom:8px; font-size:14.5px; color:var(--muted);}
+.rich-copy ul li::before{content:"·"; position:absolute; left:2px; color:var(--accent); font-weight:700;}
+.rich-copy strong{color:var(--ink); font-weight:600;}
+
+/* ============================================================
+   FLOOR PLAN TABS
+   ============================================================ */
+.tabs-bar{display:flex; gap:8px; overflow-x:auto; margin-bottom:20px; padding-bottom:4px;}
+.tabs-bar button{
+  flex:none; background:var(--white); border:1px solid var(--line-2); color:var(--muted);
+  font-family:var(--mono); font-size:12px; letter-spacing:.05em; padding:9px 16px; border-radius:var(--r-xs);
+}
+.tabs-bar button.active{background:var(--ink-2); color:var(--white); border-color:var(--ink-2);}
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+.tab-panel img{border:1px solid var(--line-2);}
+
+/* ============================================================
+   GALLERY GRID
+   ============================================================ */
+.gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:10px;}
+.gallery-grid a{position:relative; display:block; overflow:hidden; border:1px solid var(--line-2); aspect-ratio:4/3; border-radius:var(--r-xs);}
+.gallery-grid img{width:100%; height:100%; object-fit:cover; transition:transform .35s ease;}
+.gallery-grid a:hover img{transform:scale(1.06);}
+.gallery-grid a::after{
+  content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 60%,rgba(10,12,15,.55));
+  opacity:0; transition:.25s;
+}
+.gallery-grid a:hover::after{opacity:1;}
+@media(max-width:720px){ .gallery-grid{grid-template-columns:repeat(2,1fr);} }
+.viewmore-link{display:inline-block; margin-top:16px; font-family:var(--mono); font-size:12px; letter-spacing:.08em; color:var(--accent); border-bottom:1px solid var(--accent);}
+
+/* lightweight lightbox */
+#lightbox{position:fixed; inset:0; background:rgba(10,12,15,.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px;}
+#lightbox.open{display:flex;}
+#lightbox img{max-height:88vh; max-width:92vw; border:1px solid var(--accent-2);}
+#lightbox .lb-close{position:absolute; top:20px; right:26px; color:var(--white); font-size:30px; background:none; border:none;}
+
+/* ============================================================
+   AMENITIES
+   ============================================================ */
+.amenity-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+.amenity-grid li{
+  background:var(--white); border:1px solid var(--line-2); padding:16px 14px; font-size:13.5px;
+  display:flex; align-items:center; gap:10px; color:var(--ink); border-radius:var(--r-xs);
+}
+.amenity-grid li::before{content:"◆"; color:var(--accent); font-size:10px;}
+@media(max-width:720px){ .amenity-grid{grid-template-columns:repeat(2,1fr);} }
+
+/* ============================================================
+   LOCATION
+   ============================================================ */
+.loc-block{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;}
+@media(max-width:900px){ .loc-block{grid-template-columns:1fr;} }
+.loc-block img{border:1px solid var(--line-2); aspect-ratio:1/1; object-fit:cover;}
+.minutes-list li{
+  display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--line); font-size:14px;
+}
+.minutes-list li span:last-child{font-family:var(--mono); font-size:12.5px; color:var(--accent);}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-item{border-bottom:1px solid var(--line-2);}
+.faq-item h3{margin:0; font-family:var(--sans); font-weight:600; font-size:15px;}
+.faq-item h3 button{
+  width:100%; background:none; border:none; text-align:left; padding:18px 0; display:flex;
+  justify-content:space-between; align-items:center; color:var(--ink); gap:14px;
+}
+.faq-item .qn{font-family:var(--mono); color:var(--accent); font-size:12px; margin-right:10px;}
+.faq-item .icon{font-family:var(--mono); font-size:18px; color:var(--accent); flex:none;}
+.faq-content{max-height:0; overflow:hidden; transition:max-height .25s ease;}
+.faq-content p{margin:0 0 18px; color:var(--muted); font-size:14px; padding-right:30px;}
+.faq-item.open .faq-content{max-height:400px;}
+.faq-item.open .icon{transform:rotate(45deg);}
+
+/* ============================================================
+   RELATED / TRENDING
+   ============================================================ */
+.related-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+@media(max-width:900px){ .related-grid{grid-template-columns:1fr;} }
+.related-card{border:1px solid var(--line-2); background:var(--white); overflow:hidden; border-radius:var(--r-sm);}
+.related-card img{aspect-ratio:3/2; object-fit:cover;}
+.related-card .rc-body{padding:16px;}
+.related-card .price{font-family:var(--mono); font-size:11.5px; color:var(--accent); letter-spacing:.05em;}
+.related-card h3{font-family:var(--serif); font-size:17px; margin:6px 0 4px;}
+.related-card .loc{font-size:12.5px; color:var(--muted);}
+.related-card:hover{border-color:var(--accent);}
+
+.trending-list{display:flex; flex-wrap:wrap; gap:10px;}
+.trending-list li a{
+  font-family:var(--mono); font-size:12px; letter-spacing:.03em; border:1px solid var(--line-2);
+  padding:8px 14px; display:inline-block; color:var(--muted);
+}
+.trending-list li a:hover{border-color:var(--accent); color:var(--accent);}
+
+/* ============================================================
+   STICKY MOBILE CONTACT BAR
+   ============================================================ */
+.sticky-contact{position:fixed; left:0; right:0; bottom:0; z-index:60; display:flex;}
+.sticky-contact a{
+  flex:1; text-align:center; padding:14px 6px; font-family:var(--mono); font-size:12.5px; letter-spacing:.05em;
+  text-transform:uppercase; color:#fff; display:flex; align-items:center; justify-content:center; gap:6px;
+}
+.sticky-contact .whatsapp{background:var(--ink-3);}
+.sticky-contact .content{background:var(--accent); color:var(--ink);}
+.sticky-contact svg{width:16px; height:16px; fill:currentColor;}
+.desktop.sticky-contact{display:none;}
+@media(min-width:900px){
+  .mobile.sticky-contact{display:none;}
+  .desktop.sticky-contact{
+    display:flex; flex-direction:column; position:fixed; right:24px; bottom:24px; left:auto; width:auto;
+    border-radius:2px; overflow:hidden; box-shadow:var(--shadow);
+  }
+  .desktop.sticky-contact a{padding:13px 22px;}
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{background:var(--ink); color:rgba(255,255,255,.82); padding-bottom:70px;}
+@media(min-width:900px){ footer{padding-bottom:0;} }
+.footer-content-container{max-width:var(--container); margin:0 auto; padding:36px 24px; border-bottom:1px solid rgba(198,155,82,.15);}
+.footer-content-container h2{font-family:var(--serif); font-weight:450; font-size:19px; color:var(--accent-2); margin:0 0 18px;}
+.footer-links-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:8px 20px;}
+@media(max-width:900px){ .footer-links-grid{grid-template-columns:repeat(2,1fr);} }
+.footer-links-grid a{font-size:13px; color:rgba(255,255,255,.68); line-height:2.1;}
+.footer-links-grid a:hover{color:var(--accent-2);}
+.company-info{display:grid; grid-template-columns:1.2fr 1fr; gap:40px;}
+@media(max-width:900px){ .company-info{grid-template-columns:1fr;} }
+.site-title{font-family:var(--serif); font-size:22px; color:var(--white);}
+.company-intro p{font-size:13.5px; color:rgba(255,255,255,.65); max-width:420px;}
+.ct-social-box{display:flex; gap:10px; margin-top:16px;}
+.ct-icon-container{
+  width:34px; height:34px; border:1px solid rgba(198,155,82,.35); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.ct-icon-container svg{width:15px; height:15px; fill:rgba(255,255,255,.75);}
+.ct-social-box a:hover .ct-icon-container{border-color:var(--accent-2);}
+.ct-social-box a:hover svg{fill:var(--accent-2);}
+.company-contact{display:flex; flex-direction:column; gap:14px; justify-content:center;}
+.icon-btn a{display:flex; align-items:center; gap:10px; font-size:13.5px; color:rgba(255,255,255,.82);}
+.icon-btn svg{width:18px; height:18px;}
+.icon-btn svg path, .icon-btn svg g{stroke:var(--accent-2) !important;}
+.footer-copyright{max-width:var(--container); margin:0 auto; padding:20px 24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:12px; color:rgba(255,255,255,.5);}
+.footer-menu ul{display:flex; gap:16px; flex-wrap:wrap;}
+.footer-menu a:hover{color:var(--accent-2);}
+
+/* ============================================================
+   POPUP MODAL
+   ============================================================ */
+#popup-block{
+  border:1px solid var(--accent); border-radius:var(--r-sm); padding:34px; max-width:420px; width:90vw;
+  background:var(--white); box-shadow:var(--shadow); position:fixed; inset:0; margin:auto; height:fit-content;
+}
+#popup-block::backdrop{background:rgba(10,12,15,.6);}
+#popup-block:not([open]){display:none;}
+#closeDialog{position:absolute; top:14px; right:16px; background:none; border:none; font-size:22px; color:var(--muted);}
+.popup-logo{height:26px; width:auto; margin-bottom:14px;}
+.popup-heading{font-family:var(--serif); font-weight:450; font-size:22px; margin:0 0 6px;}
+#popup-block .subhead{font-size:13.5px; color:var(--muted); margin-bottom:20px;}
+#popup-block .lead-form input, #popup-block .lead-form select{
+  color:var(--ink); border-bottom:1px solid var(--line-2);
+}
+#popup-block .lead-form input::placeholder{color:var(--muted);}
+
+/* fade-in on load */
+.hero-grid > *{animation:rise .6s ease both;}
+.hero-grid > *:nth-child(2){animation-delay:.08s;}
+@keyframes rise{from{opacity:0; transform:translateY(14px);} to{opacity:1; transform:translateY(0);}}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brandmark" href="/ae/">
+      <span class="mark">A</span>
+      <span class="word">TOP LUXURY<b>Property</b></span>
+    </a>
+    <nav class="main-nav">
+      <ul id="mainNav">
+        <li class="sub-menu-container">
+          <a href="/ae/projects/">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="/ae/dubai-projects/">Dubai Projects</a></li>
+            <li><a href="/ae/abu-dhabi-projects/">Abu Dhabi Projects</a></li>
+            <li><a href="/ae/sharjah-projects/">Sharjah Projects</a></li>
+            <li><a href="/ae/ras-al-khaimah-projects/">Ras Al Khaimah Projects</a></li>
+            <li><a href="/ae/umm-al-quwain-projects/">Umm Al Quwain Projects</a></li>
+            <li><a href="/ae/ajman-projects/">Ajman Projects</a></li>
+            <li><a href="/om/muscat-projects/">Muscat Projects</a></li>
+          </ul>
+        </li>
+        <li class="sub-menu-container">
+          <a href="/ae/communities/">Communities</a>
+          <ul class="sub-menu">
+            <li><a href="/ae/dubai-communities/">Dubai Communities</a></li>
+            <li><a href="/ae/abu-dhabi-communities/">Abu Dhabi Communities</a></li>
+            <li><a href="/ae/sharjah-communities/">Sharjah Communities</a></li>
+            <li><a href="/ae/ras-al-khaimah-communities/">Ras Al Khaimah Communities</a></li>
+            <li><a href="/ae/umm-al-quwain-communities/">Umm Al Quwain Communities</a></li>
+            <li><a href="/ae/ajman-communities/">Ajman Communities</a></li>
+            <li><a href="/om/muscat-communities/">Muscat Communities</a></li>
+          </ul>
+        </li>
+        <li class="sub-menu-container">
+          <a href="#properties">Explore</a>
+          <ul class="sub-menu">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/team/">Our Team</a></li>
+            <li><a href="/ae/developers/">Developers</a></li>
+            <li><a href="/career/">Career</a></li>
+            <li><a href="/contact-us/">Contact us</a></li>
+          </ul>
+        </li>
+        <li><a href="/blog/">Blogs</a></li>
+      </ul>
+    </nav>
+    <button class="currency-btn" id="currencyBtn" type="button">AED ▾</button>
+    <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu">
+      <svg viewBox="0 0 20 20"><path d="M19 4a1 1 0 01-1 1H2a1 1 0 010-2h16a1 1 0 011 1zm0 6a1 1 0 01-1 1H2a1 1 0 110-2h16a1 1 0 011 1zm-1 7a1 1 0 100-2H2a1 1 0 100 2h16z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<div class="off-canvas" id="offCanvas">
+  <button class="close-btn" id="closeOffCanvas" type="button">&times;</button>
+  <ul id="mainNavMobile">
+    <li><a href="/ae/dubai-projects/">Projects</a>
+      <ul class="sub-menu">
+        <li><a href="/ae/dubai-projects/">Dubai Projects</a></li>
+        <li><a href="/ae/abu-dhabi-projects/">Abu Dhabi Projects</a></li>
+        <li><a href="/om/muscat-projects/">Muscat Projects</a></li>
+      </ul>
+    </li>
+    <li><a href="/ae/communities/">Communities</a></li>
+    <li><a href="/about-us/">About Us</a></li>
+    <li><a href="/team/">Our Team</a></li>
+    <li><a href="/career/">Career</a></li>
+    <li><a href="/contact-us/">Contact Us</a></li>
+    <li><a href="/blog/">Blogs</a></li>
+  </ul>
+</div>
+
+<main>
+<!-- ============================================================
+     HERO — dossier cover
+     ============================================================ -->
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="case-number"><span class="dot"></span> LIVE LISTING · CASE FILE NO. 10503 · DLRC, DUBAI</div>
+      <h1>The Archive by Imtiaz</h1>
+      <p class="locline">Off-plan residences at <a href="#location_map">Dubai Land Residence Complex</a>, developed by <a href="/ae/developers/imtiaz-developments/">Imtiaz Developments</a></p>
+
+      <div class="ledger">
+        <div class="ledger-row"><span class="label">Starting Price</span><span class="fill"></span><span class="value punit">AED 666,000</span></div>
+        <div class="ledger-row"><span class="label">Payment Plan</span><span class="fill"></span><span class="value pratio">60:40 Post-Handover</span></div>
+        <div class="ledger-row"><span class="label">Handover</span><span class="fill"></span><span class="value phandover">Q3 2028</span></div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="https://topluxuryproperty.com/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc-download-brochure/" class="btn btn-brass">Download Brochure</a>
+        <a href="#gall-open" class="btn btn-outline" id="vBtn">View Photos</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="exhibit-card">
+        <div class="exhibit-frame" id="exhibitFrame">
+          <img src="https://topluxuryproperty.com//UploadFile/gallery/7a3f2360-5f98-40b9-a8ed-7772e1578887_The_Archive_by_Imtiaz.webp" alt="The Archive by Imtiaz exterior" width="1600" height="1000" loading="lazy">
+          <div class="develop-sweep"></div>
+        </div>
+        <span class="corner-mount tl"></span>
+        <span class="corner-mount tr"></span>
+        <span class="corner-mount bl"></span>
+        <span class="corner-mount br"></span>
+      </div>
+      <div class="exhibit-caption"><span class="leader"></span> FIG. 01 — SOUTH FAÇADE, THE ARCHIVE</div>
+      <div class="stamp-badge"><span>Verified<br>Off-Plan<br>Listing · TLP</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECT DETAILS + HIGHLIGHTS + LEAD FORM
+     ============================================================ -->
+<section class="block" id="project_info">
+  <div class="wrap">
+    <p class="breadcrumbs">
+      <a href="/ae/">Home</a><span class="sep">/</span>
+      <a href="/ae/dubai-projects/">Dubai Projects</a><span class="sep">/</span>
+      <a href="/ae/dubai-communities/dlrc/">Projects in DLRC</a><span class="sep">/</span>
+      <span>The Archive by Imtiaz</span>
+    </p>
+
+    <div class="details-flex">
+      <div>
+        <div class="folio-head"><span class="folio-num">F-01</span><h2>Project Details</h2></div>
+        <ul class="details-table">
+          <li>Project Name <strong id="projnme">The Archive by Imtiaz</strong></li>
+          <li>Location <strong class="pcomu"><a href="/ae/dubai-communities/dlrc/">DLRC</a></strong></li>
+          <li>Developer <strong class="pdev"><a href="/ae/developers/imtiaz-developments/">Imtiaz Developments</a></strong></li>
+          <li>Property Type <strong class="ptype">Apartments / Duplex / Penthouse</strong></li>
+          <li>Available Units <strong>Studio, 1, 2 &amp; 3 Bedroom</strong></li>
+          <li>Payment Plan <strong class="pratio">60:40 (Post Handover)</strong></li>
+          <li>Down Payment <strong class="pdpay">20%</strong></li>
+          <li>Starting Price <strong>AED 666,000</strong></li>
+          <li>Handover Date <strong class="phandover">Q3 2028</strong></li>
+        </ul>
+
+        <div style="margin-top:36px;">
+          <div class="folio-head"><span class="folio-num">F-02</span><h2>Key Highlights</h2></div>
+          <ul class="highlights-list">
+            <li>Prime location within Dubai Land Residence Complex</li>
+            <li>Fully-furnished luxury apartments with modern interiors</li>
+            <li>Smart home — automated lighting and temperature controls</li>
+            <li>Resort amenities: rooftop cinema, pool and fitness centre</li>
+            <li>Strong ROI — expected yields up to 9%</li>
+            <li>Strategic access to major highways</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="aside-form">
+        <h3>Express Your Interest</h3>
+        <p class="subhead">Ready to upgrade your lifestyle? Register now for exclusive offers.</p>
+        <form id="frm_get_call" action="/thank-you/" method="post" class="lead-form">
+          <input name="__RequestVerificationToken" type="hidden" value="TOKEN_PLACEHOLDER" />
+          <input type="hidden" name="form_name" value="on-page" />
+          <select required name="iam"><option value="">I am</option><option value="Investor">Investor</option><option value="Buyer">Buyer</option><option value="Broker">Broker</option></select>
+          <input type="text" id="name" name="name" placeholder="Name" required />
+          <input class="intl-tel-field" type="tel" id="phone" name="phone" placeholder="Phone" />
+          <input type="email" placeholder="Email" id="email" name="email" />
+          <input type="hidden" name="url" value="https://topluxuryproperty.com/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc/" />
+          <input type="hidden" name="project_name" value="The Archive by Imtiaz" />
+          <input type="hidden" name="ProjectId" value="10503" />
+          <input type="hidden" name="community_name" value="DLRC" />
+          <input type="hidden" name="cost" value="AED 666,000" />
+          <input type="hidden" name="type" value="Apartments/ Duplex/ Penthouse" />
+          <input type="hidden" name="proj_city" value="Dubai" />
+          <input type="hidden" name="proj_country" value="UAE" />
+          <input class="form-btn" type="submit" value="Get Instant Call" />
+        </form>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PAYMENT PLAN
+     ============================================================ -->
+<section class="block tinted" id="payment_plan">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-03</span><h2>Payment Plan</h2></div>
+
+    <div class="plan-grid">
+      <div class="plan-box"><div class="plan-number">20<span>%</span></div><div class="plan-description"><b>Down Payment</b></div><div class="plan-subdescription">On Booking Date</div></div>
+      <div class="plan-box"><div class="plan-number">35<span>%</span></div><div class="plan-description"><b>During Construction</b></div><div class="plan-subdescription">In Small Instalments</div></div>
+      <div class="plan-box"><div class="plan-number">5<span>%</span></div><div class="plan-description"><b>On Handover</b></div><div class="plan-subdescription">On 100% Completion</div></div>
+      <div class="plan-box"><div class="plan-number">40<span>%</span></div><div class="plan-description"><b>Post-Handover</b></div><div class="plan-subdescription">Within 3 Years</div></div>
+    </div>
+
+    <div class="read-more-wrapper">
+      <div class="read-more-content collapsed rich-copy">
+        <h3>The Archive by Imtiaz Payment Plan — Full Breakdown</h3>
+        <p>The Archive by Imtiaz offers a flexible 60:40 post-handover payment plan: 20% down payment, 35% during construction, 5% on handover and 40% post-handover.</p>
+        <table class="ledger-table">
+          <thead><tr><th>Instalment</th><th>Payment</th><th>Milestone</th></tr></thead>
+          <tbody>
+            <tr><td>Down Payment</td><td>20%</td><td>Booking Amount</td></tr>
+            <tr><td>1st Instalment</td><td>5%</td><td>15/11/2026*</td></tr>
+            <tr><td>2nd Instalment</td><td>10%</td><td>01/04/2027*</td></tr>
+            <tr><td>3rd Instalment</td><td>5%</td><td>15/08/2027*</td></tr>
+            <tr><td>4th Instalment</td><td>10%</td><td>01/11/2027*</td></tr>
+            <tr><td>5th Instalment</td><td>5%</td><td>15/02/2028*</td></tr>
+            <tr><td>6th Instalment</td><td>5%</td><td>01/07/2028*</td></tr>
+            <tr><td>Post Handover</td><td>40% (3.3% Qtly)</td><td>Within 3 Years</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Total upfront cost:</strong> for a unit starting at AED 666,000 you'll need approximately AED 164,000 upfront — covering the 20% down payment, 4% DLD fee, Oqood registration and admin charges.</p>
+      </div>
+      <button type="button" class="read-more-btn">Read More</button>
+    </div>
+    <a href="https://topluxuryproperty.com/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc-download-paymentplan/" class="btn btn-outline" style="margin-top:20px;border-color:var(--line-2);color:var(--ink);">View Full Payment Plan</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     OVERVIEW
+     ============================================================ -->
+<section class="block" id="overview">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-04</span><h2>Brief Overview</h2></div>
+    <div class="read-more-wrapper">
+      <div class="read-more-content collapsed rich-copy">
+        <h3>What Is The Archive by Imtiaz?</h3>
+        <p>Imtiaz presents The Archive, an off-plan project at DLRC, Wadi Al Safa 5, Dubai offering studio, 1, 2 &amp; 3 bedroom apartments with best-in-class features and facilities, expected to hand over in Q3 2028.</p>
+        <h3>Key Facts at a Glance</h3>
+        <ul>
+          <li><strong>Developer —</strong> Imtiaz Development</li>
+          <li><strong>Location —</strong> DLRC, Wadi Al Safa 5</li>
+          <li><strong>Unit types —</strong> Studios, 1, 2 &amp; 3 Bedroom Apartments</li>
+          <li><strong>Starting price —</strong> AED 666,000 (approx.)</li>
+          <li><strong>Payment plan —</strong> 60:40 (Post Handover)</li>
+          <li><strong>Ownership —</strong> Freehold</li>
+        </ul>
+        <h3>Why Invest in The Archive by Imtiaz?</h3>
+        <ul>
+          <li><strong>High ROI:</strong> yields estimated at 7–9%</li>
+          <li><strong>Turnkey units:</strong> fully furnished with integrated appliances</li>
+          <li><strong>Low entry point:</strong> starting prices from AED 666,000</li>
+          <li><strong>Tenant pool:</strong> minutes from Silicon Oasis and Academic City</li>
+        </ul>
+      </div>
+      <button type="button" class="read-more-btn">Read More</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STARTING PRICE
+     ============================================================ -->
+<section class="block tinted" id="project_price">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-05</span><h2>Starting Price</h2></div>
+    <div class="read-more-wrapper">
+      <div class="read-more-content collapsed rich-copy">
+        <p>The expected starting price for The Archive by Imtiaz is AED 666,000 for a studio apartment in Dubai Land Residence Complex.</p>
+        <table class="ledger-table">
+          <thead><tr><th>Unit Type</th><th>Starting Price (AED)</th></tr></thead>
+          <tbody>
+            <tr><td>Studio Apartment</td><td>666,000 onwards</td></tr>
+            <tr><td>1 Bedroom Apartment</td><td>850,000 – 920,000</td></tr>
+            <tr><td>2 Bedroom Apartment</td><td>1,250,000 – 1,350,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button type="button" class="read-more-btn">Read More</button>
+    </div>
+    <a href="#popup" class="btn btn-brass" style="margin-top:20px;" data-open-popup>Get The Best Price</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     FLOOR PLAN
+     ============================================================ -->
+<section class="block" id="floor_plan">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-06</span><h2>Floorplan</h2></div>
+    <p class="rich-copy" style="color:var(--muted); margin-bottom:24px;">The Archive by Imtiaz offers a wide range of floor plans across studios, 1 &amp; 2 bedroom apartments, each crafted to maximise space efficiency with fully equipped kitchens and elegantly detailed bathrooms.</p>
+
+    <table class="fl_pln" style="display:none"><thead><tr><th>Type</th><th>Size (sqft)</th><th>Price Starting at</th><th>Image</th></tr></thead><tbody></tbody></table>
+
+    <div class="tabs-bar" data-tabgroup="floorplan-tabs">
+      <button class="active" data-target="tabb0">Studio</button>
+      <button data-target="tabb1">1 Bedroom</button>
+      <button data-target="tabb2">2 Bedroom</button>
+    </div>
+    <div id="floorplan-tabs" class="tabgroup">
+      <div id="tabb0" class="tab-panel active"><img src="https://topluxuryproperty.com//UploadFile/gallery/7a3f2360-5f98-40b9-a8ed-7772e1578887_The_Archive_by_Imtiaz.webp" alt="Studio Floor Plan" loading="lazy"></div>
+      <div id="tabb1" class="tab-panel"><img src="https://topluxuryproperty.com//UploadFile/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp" alt="1 Bedroom Floor Plan" loading="lazy"></div>
+      <div id="tabb2" class="tab-panel"><img src="https://topluxuryproperty.com//UploadFile/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp" alt="2 Bedroom Floor Plan" loading="lazy"></div>
+    </div>
+    <a href="https://topluxuryproperty.com/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc-download-floorplan/" class="btn btn-outline" style="margin-top:20px;border-color:var(--line-2);color:var(--ink);">Download Floorplan</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PHOTO GALLERY
+     ============================================================ -->
+<section class="block tinted" id="photo_gallary">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-07</span><h2>Photo Gallery</h2></div>
+    <div class="gallery-grid" id="gal_cnt">
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/0a3460d2-69e2-46ff-855d-94e6407d12c8_dining_area_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/0a3460d2-69e2-46ff-855d-94e6407d12c8_dining_area_of_The_Archive_by_Imtiaz.webp/public" alt="Dining area"></a>
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp/public" alt="Exteriors"></a>
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp/public" alt="Living area"></a>
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/73cc01cc-6885-4566-b202-9636af415eee_outdoor_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/73cc01cc-6885-4566-b202-9636af415eee_outdoor_of_The_Archive_by_Imtiaz.webp/public" alt="Outdoor"></a>
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/a72b050c-f6dd-4e9f-8ede-c16199f6fe73_spacious_living_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/a72b050c-f6dd-4e9f-8ede-c16199f6fe73_spacious_living_of_The_Archive_by_Imtiaz.webp/public" alt="Spacious living"></a>
+      <a href="#" class="lb-trigger" data-full="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/38dd646f-9f61-4fb5-bc59-e2639acd0f28_swimming_pool_of_The_Archive_by_Imtiaz.webp/public"><img loading="lazy" src="https://imagedelivery.net/X3vQS2PlZ9E9Wp7xHFFOwg/gallery/38dd646f-9f61-4fb5-bc59-e2639acd0f28_swimming_pool_of_The_Archive_by_Imtiaz.webp/public" alt="Swimming pool"></a>
+    </div>
+    <a id="gal_viewmore" href="#gall-open" class="viewmore-link">View All Photos →</a>
+  </div>
+</section>
+
+<!-- lightbox for photo gallery grid -->
+<div id="lightbox"><button class="lb-close" id="lbClose" type="button">&times;</button><img id="lbImg" src="" alt=""></div>
+
+<!-- gallery overlay (all photos + floor plans + filters) -->
+<section class="topGallerySec" id="gall-open" style="position:fixed; inset:0; background:var(--ink); z-index:150; display:none; overflow:auto;">
+  <div class="wrap" style="padding-top:24px; padding-bottom:60px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+      <div style="display:flex; gap:8px;">
+        <a class="btn gAll active" data-filter="*" href="#" style="border:1px solid var(--accent); color:var(--white); padding:8px 16px; font-size:11px;">All</a>
+        <a class="btn" data-filter=".gal" href="#" style="border:1px solid rgba(198,155,82,.4); color:var(--white); padding:8px 16px; font-size:11px;">Gallery</a>
+        <a class="btn" data-filter=".fp" href="#" style="border:1px solid rgba(198,155,82,.4); color:var(--white); padding:8px 16px; font-size:11px;">Floor Plan</a>
+      </div>
+      <button id="close_gall" type="button" style="background:none;border:none;">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2C16.714 2 19.0711 2 20.5355 3.46447C22 4.92893 22 7.28595 22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12Z" stroke="#c69b52" stroke-width="1.5"/><path d="M14.5 9.5L9.5 14.5M9.5 9.5L14.5 14.5" stroke="#c69b52" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="gall" class="gallery-grid" style="grid-template-columns:repeat(3,1fr);">
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/7a3f2360-5f98-40b9-a8ed-7772e1578887_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/7a3f2360-5f98-40b9-a8ed-7772e1578887_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/7a3f2360-5f98-40b9-a8ed-7772e1578887_The_Archive_by_Imtiaz.webp" alt="Hero image"></a>
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/0a3460d2-69e2-46ff-855d-94e6407d12c8_dining_area_of_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/0a3460d2-69e2-46ff-855d-94e6407d12c8_dining_area_of_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/0a3460d2-69e2-46ff-855d-94e6407d12c8_dining_area_of_The_Archive_by_Imtiaz.webp" alt="Dining area"></a>
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/164acda8-d8e9-48f2-bbd8-0d5fdb800042_exteriors_of_The_Archive_by_Imtiaz.webp" alt="Exteriors"></a>
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/880ead92-1f4f-4875-bbdd-1ff6a71a909a_living_area_of_The_Archive_by_Imtiaz.webp" alt="Living area"></a>
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/73cc01cc-6885-4566-b202-9636af415eee_outdoor_of_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/73cc01cc-6885-4566-b202-9636af415eee_outdoor_of_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/73cc01cc-6885-4566-b202-9636af415eee_outdoor_of_The_Archive_by_Imtiaz.webp" alt="Outdoor"></a>
+      <a href="https://topluxuryproperty.com//UploadFile/gallery/38dd646f-9f61-4fb5-bc59-e2639acd0f28_swimming_pool_of_The_Archive_by_Imtiaz.webp" class="revGallery-anchor gal lb-trigger" data-full="https://topluxuryproperty.com//UploadFile/gallery/38dd646f-9f61-4fb5-bc59-e2639acd0f28_swimming_pool_of_The_Archive_by_Imtiaz.webp"><img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/38dd646f-9f61-4fb5-bc59-e2639acd0f28_swimming_pool_of_The_Archive_by_Imtiaz.webp" alt="Swimming pool"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURES & AMENITIES
+     ============================================================ -->
+<section class="block" id="project_features">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-08</span><h2>Features &amp; Amenities</h2></div>
+    <p class="rich-copy" style="color:var(--muted); margin-bottom:22px;">A modern luxury lifestyle packed with premium leisure amenities — fully-equipped fitness centres, abundant greenery and waterbodies, a stylish club room, dedicated BBQ area, kids' play zones and a kids' pool.</p>
+    <ul class="amenity-grid li_amenities">
+      <li>Swimming Pool</li><li>Gymnasium</li><li>Kids Play Area</li>
+      <li>BBQ Area</li><li>Club House</li><li>24/7 Security</li>
+      <li>Landscaped Gardens</li><li>Retail Podium</li><li>Smart Home System</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     LOCATION / MASTER PLAN
+     ============================================================ -->
+<section class="block tinted" id="location_advantage">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-09</span><h2>Master Plan &amp; Location</h2></div>
+    <div class="loc-block">
+      <div class="rich-copy">
+        <h3>Where Is The Archive by Imtiaz Located?</h3>
+        <p>The Archive by Imtiaz sits within Dubai Land Residence Complex (DLRC), Wadi Al Safa 5 — a rapidly growing 14 million sq ft mixed-use, 100% freehold community along Dubai–Al Ain Road and Emirates Road.</p>
+        <h3>Lifestyle &amp; Everyday Convenience</h3>
+        <ul>
+          <li><strong>Malls:</strong> Dubai Outlet Mall, Silicon Central Mall, Mark &amp; Save Mall</li>
+          <li><strong>Schools:</strong> The Aquila School, GEMS FirstPoint School</li>
+          <li><strong>Healthcare:</strong> Aster Clinic, Medi Centres Polyclinic</li>
+          <li><strong>Worship:</strong> DLRC Community Mosque, Skycourts Mosque</li>
+        </ul>
+        <a class="btn btn-brass" href="#popup" data-open-popup>Get VIP Access</a>
+      </div>
+      <img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/441d8146-58af-49fd-9f51-ad5e7903e3cb_location_advantage_of_The_Archive_by_Imtiaz.webp" alt="Location advantage" width="1080" height="1080">
+    </div>
+  </div>
+</section>
+
+<section class="block" id="location_map">
+  <div class="wrap">
+    <div class="loc-block">
+      <img loading="lazy" src="https://topluxuryproperty.com//UploadFile/gallery/c3c1cc11-8370-4fe7-9a9b-870a03884fcc_connectivity_of_The_Archive_by_Imtiaz.webp" alt="Connectivity map" width="1080" height="1080">
+      <div>
+        <div class="folio-head" style="margin-bottom:20px;"><span class="folio-num">F-10</span><h2>Location &amp; Connectivity</h2></div>
+        <ul class="minutes-list">
+          <li><span>Downtown Dubai</span><span>28 min</span></li>
+          <li><span>Dubai International Airport</span><span>25 min</span></li>
+          <li><span>Al Maktoum International Airport</span><span>20 min</span></li>
+          <li><span>Dubai Silicon Oasis</span><span>5 min</span></li>
+          <li><span>Global Village</span><span>15 min</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section class="block tinted" id="faq">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-11</span><h2>Frequently Asked Questions</h2></div>
+    <div class="faq_list">
+      <div class="faq-item">
+        <h3><button type="button"><span><span class="qn">Q01</span>What is the starting price of The Archive by Imtiaz?</span><span class="icon">+</span></button></h3>
+        <div class="faq-content"><p>Starting price is AED 666,000 for a studio apartment.</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button"><span><span class="qn">Q02</span>What is the payment plan?</span><span class="icon">+</span></button></h3>
+        <div class="faq-content"><p>A flexible 60:40 post-handover plan — 20% down payment, 35% during construction, 5% on handover, and 40% over 3 years post-handover.</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button"><span><span class="qn">Q03</span>When is the expected handover?</span><span class="icon">+</span></button></h3>
+        <div class="faq-content"><p>The Archive by Imtiaz is expected to hand over in Q3 2028.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     RELATED + TRENDING
+     ============================================================ -->
+<section class="block" id="related-listing">
+  <div class="wrap">
+    <a href="/ae/dubai-communities/dlrc/"><div class="folio-head"><span class="folio-num">F-12</span><h2>Off-Plan Projects at DLRC</h2></div></a>
+    <div class="related-grid">
+      <a class="related-card" href="/ae/dubai-projects/treppan-vision-by-fakhruddin-at-dlrc-dubai/">
+        <img src="https://topluxuryproperty.com//UploadFile/gallery/4ec35e4f-8dd0-416c-bfc1-3ad4471d3de8_feature_of_Treppan_Vision.webp" alt="Treppan Vision by Fakhruddin" width="630" height="420">
+        <div class="rc-body"><p class="price">On Request</p><h3>Treppan Vision by Fakhruddin</h3><p class="loc">1, 2 &amp; 3 Bedroom</p></div>
+      </a>
+      <a class="related-card" href="/ae/dubai-projects/aelin-by-zoya-at-dlrc-dubai/">
+        <img src="https://topluxuryproperty.com//UploadFile/gallery/1e51d661-19c9-4a89-bd5c-c30bc793b2c4_feature_of_Aelin_by_Zoya.webp" alt="Aelin by Zoya" width="630" height="420">
+        <div class="rc-body"><p class="price">AED 750,000</p><h3>Aelin by Zoya</h3><p class="loc">Studios, 1 &amp; 2 Bedroom</p></div>
+      </a>
+      <a class="related-card" href="/ae/dubai-projects/verde-level-1-by-object-1-dlrc-dubai/">
+        <img src="https://topluxuryproperty.com//UploadFile/gallery/Feature_of_Verde_Level_1_639138398820515548.webp" alt="Verde Level 1" width="630" height="420">
+        <div class="rc-body"><p class="price">On Request</p><h3>Verde Level 1</h3><p class="loc">&nbsp;</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block tinted" id="trending_projects">
+  <div class="wrap">
+    <div class="folio-head"><span class="folio-num">F-13</span><h2>Trending Projects</h2></div>
+    <ul class="trending-list">
+      <li><a href="/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc/">The Archive by Imtiaz</a></li>
+      <li><a href="/ae/dubai-projects/emaar-golf-trails-at-emaar-south-dubai/">Emaar Golf Trails</a></li>
+      <li><a href="/ae/dubai-projects/shione-by-beyond-at-dubai-island/">Shione by Beyond</a></li>
+      <li><a href="/ae/dubai-projects/roudah-at-expo-valley-views-dubai/">Roudah by Expo City Dubai</a></li>
+      <li><a href="/ae/dubai-projects/arancia-yards-by-beyond-at-dlrc/">Arancia Yards by Beyond</a></li>
+      <li><a href="/ae/dubai-projects/tilal-oasis-by-binghatti-dubai/">Tilal Oasis by Binghatti</a></li>
+      <li><a href="/ae/dubai-projects/sobha-the-willows-at-sobha-sanctuary-dubai/">Sobha The Willows</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- ============================================================
+     STICKY CONTACT BARS
+     ============================================================ -->
+<section class="desktop sticky-contact">
+  <a class="whatsapp" href="https://api.whatsapp.com/send?phone=+971521948238&text=Hi,%20send%20me%20the%20details%20of%20The%20Archive%20by%20Imtiaz" target="_blank" rel="noopener">
+    <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6z"/></svg>
+    WhatsApp
+  </a>
+  <a class="content" href="#popup" data-open-popup>Get Free Consultation</a>
+</section>
+<section class="mobile sticky-contact">
+  <a class="whatsapp" href="https://api.whatsapp.com/send?phone=+971521948238&text=Hi,%20send%20me%20the%20details%20of%20The%20Archive%20by%20Imtiaz" target="_blank" rel="noopener">
+    <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6z"/></svg>
+  </a>
+  <a class="content" href="tel:+971585123244"><b>Call Now</b></a>
+  <a class="content" href="#popup" data-open-popup><b>Enquire Now</b></a>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-content-container">
+    <h2>Off-Plan Projects for Sale</h2>
+    <ul class="footer-links-grid">
+      <li><a href="/ae/dubai-projects/the-archive-by-imtiaz-at-dlrc/">The Archive by Imtiaz</a></li>
+      <li><a href="/ae/dubai-projects/emaar-golf-trails-at-emaar-south-dubai/">Emaar Golf Trails</a></li>
+      <li><a href="/ae/dubai-projects/roudah-at-expo-valley-views-dubai/">Roudah by Expo City Dubai</a></li>
+      <li><a href="/ae/dubai-projects/tilal-oasis-by-binghatti-dubai/">Tilal Oasis by Binghatti</a></li>
+      <li><a href="/ae/dubai-projects/damac-district-tower-b-at-damac-hills-dubai/">Damac District Tower B</a></li>
+      <li><a href="/ae/dubai-projects/emaar-golf-vale-at-emaar-south-dubai/">Emaar Golf Vale</a></li>
+      <li><a href="/ae/dubai-projects/emaar-creek-haven/">Emaar Creek Haven</a></li>
+      <li><a href="/ae/dubai-projects/the-acres-phase-2-by-meraas-at-dubailand/">The Acres Phase 2</a></li>
+    </ul>
+  </div>
+  <div class="footer-content-container">
+    <h2>Top Communities</h2>
+    <ul class="footer-links-grid">
+      <li><a href="/ae/dubai-communities/sobha-hartland-2/">Sobha Hartland 2</a></li>
+      <li><a href="/ae/dubai-communities/downtown-dubai/">Downtown Dubai</a></li>
+      <li><a href="/ae/dubai-communities/business-bay/">Business Bay</a></li>
+      <li><a href="/ae/dubai-communities/dubai-creek-harbour/">Dubai Creek Harbour</a></li>
+      <li><a href="/ae/dubai-communities/damac-hills/">Damac Hills</a></li>
+      <li><a href="/ae/dubai-communities/the-valley/">The Valley</a></li>
+      <li><a href="/ae/dubai-communities/the-oasis/">The Oasis</a></li>
+      <li><a href="/ae/dubai-communities/dubai-islands/">Dubai Islands</a></li>
+    </ul>
+  </div>
+  <div class="footer-content-container company-info">
+    <div class="company-intro">
+      <h2 class="site-title">Top Luxury Property</h2>
+      <p>Top Luxury Property is one of the finest real estate companies in Dubai, helping you buy or sell exclusive properties across the UAE and Oman.</p>
+      <div class="ct-social-box">
+        <a href="https://www.linkedin.com/company/topluxuryproperty/" target="_blank" rel="me noopener" aria-label="LinkedIn"><span class="ct-icon-container"><svg viewBox="0 0 20 20"><path d="M18.6,0H1.4C0.6,0,0,0.6,0,1.4v17.1C0,19.4,0.6,20,1.4,20h17.1c0.8,0,1.4-0.6,1.4-1.4V1.4C20,0.6,19.4,0,18.6,0z M6,17.1h-3V7.6h3L6,17.1L6,17.1zM4.6,6.3c-1,0-1.7-0.8-1.7-1.7s0.8-1.7,1.7-1.7c0.9,0,1.7,0.8,1.7,1.7C6.3,5.5,5.5,6.3,4.6,6.3z M17.2,17.1h-3v-4.6c0-1.1,0-2.5-1.5-2.5c-1.5,0-1.8,1.2-1.8,2.5v4.7h-3V7.6h2.8v1.3h0c0.4-0.8,1.4-1.5,2.8-1.5c3,0,3.6,2,3.6,4.5V17.1z"/></svg></span></a>
+        <a href="https://www.facebook.com/TopLuxuryProperty/" target="_blank" rel="me noopener" aria-label="Facebook"><span class="ct-icon-container"><svg viewBox="0 0 20 20"><path d="M20,10.1c0-5.5-4.5-10-10-10S0,4.5,0,10.1c0,5,3.7,9.1,8.4,9.9v-7H5.9v-2.9h2.5V7.9C8.4,5.4,9.9,4,12.2,4c1.1,0,2.2,0.2,2.2,0.2v2.5h-1.3c-1.2,0-1.6,0.8-1.6,1.6v1.9h2.8L13.9,13h-2.3v7C16.3,19.2,20,15.1,20,10.1z"/></svg></span></a>
+        <a href="https://www.instagram.com/topluxuryproperty/" target="_blank" rel="me noopener" aria-label="Instagram"><span class="ct-icon-container"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.3"/><path d="M14.2,0H5.8C2.6,0,0,2.6,0,5.8v8.3C0,17.4,2.6,20,5.8,20h8.3c3.2,0,5.8-2.6,5.8-5.8V5.8C20,2.6,17.4,0,14.2,0zM10,15c-2.8,0-5-2.2-5-5s2.2-5,5-5s5,2.2,5,5S12.8,15,10,15z M15.8,5C15.4,5,15,4.6,15,4.2s0.4-0.8,0.8-0.8s0.8,0.4,0.8,0.8S16.3,5,15.8,5z"/></svg></span></a>
+        <a href="https://wa.me/971521948238" target="_blank" rel="me noopener" aria-label="WhatsApp"><span class="ct-icon-container"><svg viewBox="0 0 20 20"><path d="M10,0C4.5,0,0,4.5,0,10c0,1.9,0.5,3.6,1.4,5.1L0.1,20l5-1.3C6.5,19.5,8.2,20,10,20c5.5,0,10-4.5,10-10S15.5,0,10,0z"/></svg></span></a>
+      </div>
+    </div>
+    <div class="company-contact">
+      <div class="icon-btn">
+        <a href="tel:+971585123244">
+          <svg width="20" height="21" viewBox="0 0 20 21" fill="none"><path d="M17.3084 17.2372C17.3084 17.5372 17.2417 17.8456 17.1001 18.1456C16.9584 18.4456 16.7751 18.7289 16.5334 18.9956C16.1251 19.4456 15.6751 19.7706 15.1667 19.9789C14.6667 20.1872 14.1251 20.2956 13.5417 20.2956C12.6917 20.2956 11.7834 20.0956 10.8251 19.6872C9.86675 19.2789 8.90842 18.7289 7.95842 18.0372C7.00008 17.3372 6.09175 16.5622 5.22508 15.7039C4.36675 14.8372 3.59175 13.9289 2.90008 12.9789" stroke="#c69b52" stroke-width="1.2" stroke-linecap="round"/></svg>
+          +971 58 512 3244
+        </a>
+      </div>
+      <div class="icon-btn">
+        <a href="mailto:hello@topluxuryproperty.com">
+          <svg width="20" height="21" viewBox="0 0 20 21" fill="none"><path d="M14.1667 18.0456H5.83341C3.33341 18.0456 1.66675 16.7956 1.66675 13.8789V8.04557C1.66675 5.12891 3.33341 3.87891 5.83341 3.87891H14.1667C16.6667 3.87891 18.3334 5.12891 18.3334 8.04557V13.8789C18.3334 16.7956 16.6667 18.0456 14.1667 18.0456Z" stroke="#c69b52" stroke-width="1.2"/></svg>
+          hello@topluxuryproperty.com
+        </a>
+      </div>
+      <div class="icon-btn">
+        <a href="https://www.google.com/maps" target="_blank" rel="noopener">
+          <svg width="20" height="21" viewBox="0 0 20 21" fill="none"><path d="M9.9999 12.1531C11.4358 12.1531 12.5999 10.9891 12.5999 9.55313C12.5999 8.11718 11.4358 6.95312 9.9999 6.95312C8.56396 6.95312 7.3999 8.11718 7.3999 9.55313C7.3999 10.9891 8.56396 12.1531 9.9999 12.1531Z" stroke="#c69b52" stroke-width="1.2"/></svg>
+          910, Clover Bay, Business Bay, Dubai
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>© 2026 TopLuxuryProperty.com | All Rights Reserved</p>
+    <div class="footer-menu">
+      <ul>
+        <li><a href="/ae/">Home</a></li>
+        <li><a href="/contact-us/">Contact Us</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     LEAD POPUP
+     ============================================================ -->
+<dialog id="popup-block">
+  <button id="closeDialog" type="button">&times;</button>
+  <img class="popup-logo" src="https://topluxuryproperty.com/assets/topluxuryproperty-logo-black-small.webp" alt="Top Luxury Property logo" loading="lazy">
+  <h3 class="popup-heading">Register Your Interest</h3>
+  <p class="subhead">Ready to upgrade your lifestyle? Register now for exclusive offers.</p>
+  <form id="frm_enq" class="lead-form">
+    <input name="__RequestVerificationToken" type="hidden" value="TOKEN_PLACEHOLDER" />
+    <input type="hidden" name="form_name" value="popup" />
+    <input type="hidden" name="project_name" value="The Archive by Imtiaz" />
+    <input type="hidden" name="ProjectId" value="10503" />
+    <input type="hidden" name="community_name" value="DLRC" />
+    <input type="hidden" name="cost" value="AED 666,000" />
+    <input type="hidden" name="type" value="Apartments/ Duplex/ Penthouse" />
+    <input type="hidden" name="proj_city" value="Dubai" />
+    <input type="hidden" name="proj_country" value="UAE" />
+    <select required name="iam"><option value="">Select</option><option value="Investor">I am a investor</option><option value="Buyer">I am a buyer</option><option value="Broker">I am a broker</option></select>
+    <input required placeholder="Name" type="text" id="popup-name" name="name" />
+    <input required placeholder="Email" type="email" id="popup-email" name="email" />
+    <input class="intl-tel-field" type="tel" id="popup-phone" name="phone" placeholder="Phone" required />
+    <input class="form-btn" type="submit" value="Get Instant Call" />
+  </form>
+</dialog>
+
+<!-- templates kept for backend-driven sections (connectivity + FAQ), unused in this static mock -->
+<template id="pc_item">
+  <li><span>%Header%</span><div><span>Minutes</span><span>%SubHeader%</span></div></li>
+</template>
+<template id="tmp_faq">
+  <div class="faq-item">
+    <h3><button type="button"><span>%QNS%</span><span class="icon">+</span></button></h3>
+    <div class="faq-content"><p>%ANS%</p></div>
+  </div>
+</template>
+
+<script>
+// ---- hero exhibit photo: "develops" from monochrome to full colour, like a print in a darkroom ----
+const exhibitFrame = document.getElementById('exhibitFrame');
+if(exhibitFrame){
+  setTimeout(() => exhibitFrame.classList.add('developed'), 450);
+}
+
+// ---- mobile off-canvas nav ----
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const offCanvas = document.getElementById('offCanvas');
+const scrim = document.getElementById('scrim');
+const closeOffCanvas = document.getElementById('closeOffCanvas');
+function openNav(){ offCanvas.classList.add('open'); scrim.classList.add('show'); }
+function closeNav(){ offCanvas.classList.remove('open'); scrim.classList.remove('show'); }
+hamburgerBtn?.addEventListener('click', openNav);
+closeOffCanvas?.addEventListener('click', closeNav);
+scrim?.addEventListener('click', closeNav);
+
+// ---- currency dropdown (placeholder toggle) ----
+document.getElementById('currencyBtn')?.addEventListener('click', function(){
+  const list = ['AED','INR','USD','OMR'];
+  const cur = this.textContent.replace(' ▾','').trim();
+  const next = list[(list.indexOf(cur)+1) % list.length];
+  this.textContent = next + ' ▾';
+});
+
+// ---- read more / read less ----
+document.querySelectorAll('.read-more-wrapper').forEach(wrap => {
+  const content = wrap.querySelector('.read-more-content');
+  const btn = wrap.querySelector('.read-more-btn');
+  if(!content || !btn) return;
+  btn.addEventListener('click', () => {
+    const collapsed = content.classList.toggle('collapsed');
+    if(collapsed){ content.style.maxHeight = '260px'; btn.textContent = 'Read More'; }
+    else { content.style.maxHeight = content.scrollHeight + 'px'; btn.textContent = 'Read Less'; }
+  });
+});
+
+// ---- floor plan tabs ----
+document.querySelectorAll('.tabs-bar button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tabs-bar button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.target)?.classList.add('active');
+  });
+});
+
+// ---- FAQ accordion ----
+document.querySelectorAll('.faq-item h3 button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    item.parentElement.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+
+// ---- lightbox ----
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+document.querySelectorAll('.lb-trigger').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    lbImg.src = a.dataset.full || a.getAttribute('href');
+    lightbox.classList.add('open');
+  });
+});
+document.getElementById('lbClose')?.addEventListener('click', () => lightbox.classList.remove('open'));
+lightbox?.addEventListener('click', e => { if(e.target === lightbox) lightbox.classList.remove('open'); });
+
+// ---- full gallery overlay + isotope-lite filter ----
+const gallOpen = document.getElementById('gall-open');
+document.querySelectorAll('#vBtn, #gal_cnt, #gal_viewmore').forEach(el => {
+  el.addEventListener('click', e => { e.preventDefault(); gallOpen.style.display = 'block'; document.body.style.overflow = 'hidden'; });
+});
+document.getElementById('close_gall')?.addEventListener('click', () => { gallOpen.style.display = 'none'; document.body.style.overflow = 'auto'; });
+document.querySelectorAll('.topGallery_Btns a, #gall-open [data-filter]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const filter = a.dataset.filter;
+    document.querySelectorAll('#gall-open [data-filter]').forEach(x => x.classList.remove('active'));
+    a.classList.add('active');
+    document.querySelectorAll('#gall > a').forEach(item => {
+      item.style.display = (filter === '*' || item.classList.contains(filter.replace('.',''))) ? '' : 'none';
+    });
+  });
+});
+
+// ---- lead popup dialog ----
+const popup = document.getElementById('popup-block');
+document.querySelectorAll('[data-open-popup]').forEach(a => {
+  a.addEventListener('click', e => { e.preventDefault(); popup.showModal ? popup.showModal() : popup.setAttribute('open',''); });
+});
+document.getElementById('closeDialog')?.addEventListener('click', () => popup.close ? popup.close() : popup.removeAttribute('open'));
+
+// ---- form submit placeholders (wire to real endpoint on integration) ----
+document.querySelectorAll('.lead-form').forEach(f => {
+  f.addEventListener('submit', e => { e.preventDefault(); alert('Form captured — connect this to /thank-you/ endpoint in Razor.'); });
+});
+</script>
+</body>
+</html>
